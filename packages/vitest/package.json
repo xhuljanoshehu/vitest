@@ -125,7 +125,7 @@
     "@vitest/ui": "workspace:*",
     "happy-dom": "*",
     "jsdom": "*",
-    "vite": "^6.4.0 || ^7.0.0 || ^8.0.0"
+    "vite": "^8.4.2"
   },
   "peerDependenciesMeta": {
     "@edge-runtime/vm": {
@@ -203,7 +203,7 @@
     "birpc": "catalog:",
     "cac": "catalog:",
     "flatted": "catalog:",
-    "happy-dom": "^20.11.2",
+    "happy-dom": "^21.0.4",
     "jsdom": "^29.1.1",
     "local-pkg": "^1.2.1",
     "mime": "^4.1.0",
@@ -212,7 +212,7 @@
     "strip-literal": "catalog:",
     "tinyhighlight": "catalog:",
     "tinyrainbow": "catalog:",
-    "vite": "^6.4.0 || ^7.0.0 || ^8.0.0",
+    "vite": "^8.4.2",
     "ws": "catalog:"
   }
 }
